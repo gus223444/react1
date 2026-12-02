@@ -7,7 +7,7 @@ function App() {
   return (
     <main>
       <Timer/>
-      {/* <Parent/> */}
+      <Parent/>
     </main >
   )
 }
