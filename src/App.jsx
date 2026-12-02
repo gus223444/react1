@@ -1,12 +1,12 @@
-import './App.css'
-import Counter from './components/Counter'
+import MyComponent from "./components/MyComponent";
 
-function App() {
-
+const App = () => {
   return (
-    <main>
-      <Counter/>
-    </main>
-  )
-}
-export default App
+    <div>
+      <h1>Context API Example</h1>
+      <MyComponent />
+    </div>
+  );
+};
+
+export default App;
